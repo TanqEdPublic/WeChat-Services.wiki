@@ -16,7 +16,7 @@ MongoDB Engine will look for this directories to store your repositories.
    - Close all opened consoles
    - Now we can run a server that listen for connections to database. Open console and type the following command: `mongod`.
 If command is not recognized, check if environment variables set correctly, perform system reboot if needed. 
-   - Re-open all opened consoles and try to run following command: `mongo` or `mongo.exe`. 
+   - To run CLI: `mongo` or `mongo.exe`. 
 
 ### Installation instructions for Mac OSX
 ***  Install MongoDB Community Edition with Homebrew
