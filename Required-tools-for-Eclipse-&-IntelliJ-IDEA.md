@@ -17,3 +17,7 @@ $java -jar lombok.jar
   - Download the [latest release](https://projectlombok.org/download.html) and install it manually using <kbd>Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Install plugin from disk...</kbd>
 
 Restart IDE.
+
+## support MySQLIntegrityConstraintViolationException for IntelliJ
+- Download [MySQL JDBC Connector] (https://dev.mysql.com/downloads/connector/j/)
+- <kbd>File</kbd> > <kbd>Project Structure</kbd> > <kbd>library</kbd> > <kbd>+</kbd> > +mysql-connector-java.jar > <kbd>ok</kbd>
