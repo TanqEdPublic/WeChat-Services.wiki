@@ -18,6 +18,6 @@ $java -jar lombok.jar
 
 Restart IDE.
 
-## support MySQLIntegrityConstraintViolationException for IntelliJ
+## support MySQL Exceptions for IntelliJ
 - Download [MySQL JDBC Connector] (https://dev.mysql.com/downloads/connector/j/)
 - <kbd>File</kbd> > <kbd>Project Structure</kbd> > <kbd>library</kbd> > <kbd>+</kbd> > +mysql-connector-java.jar > <kbd>ok</kbd>
