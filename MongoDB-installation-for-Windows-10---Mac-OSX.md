@@ -1,9 +1,9 @@
 # MongoDB installation and basic user guide for Windows 10 / Mac OSX
 ### Installation instructions for Win10
-* Download [installer] (https://www.mongodb.com/download-center?jmp=nav#community) and follow installation instructions
+* Download [installer](https://www.mongodb.com/download-center?jmp=nav#community) and follow installation instructions
 * Create directories data and db: `C:\data\db`.
 MongoDB Engine will look for this directories to store your repositories.
-* Install [Robomongo] (https://robomongo.org/) third party GUI tool to monitor your database with comfort 
+* Install [Robomongo](https://robomongo.org/) third party GUI tool to monitor your database with comfort 
 * Create system variables pointing to bin directory to use MongoDB commands and shell from your favorite console.
    - Search Windows for 'system variables'
    - Click on Environment variables
@@ -54,4 +54,4 @@ $mkdir -p /data/db
 ```bash
 $mongod
 ```
-* third party GUI tool [Toad] (http://www.toadworld.com/)
+* third party GUI tool [Toad](http://www.toadworld.com/)
