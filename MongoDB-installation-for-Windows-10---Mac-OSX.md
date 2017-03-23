@@ -25,7 +25,7 @@ $brew update
 $brew install mongodb
 ```
 *** Install MongoDB Community Edition Manually
-   - [Download] (https://www.mongodb.org/downloads) the binary files for the desired release of MongoDB
+   - [Download](https://www.mongodb.org/downloads) the binary files for the desired release of MongoDB
 ```bash
 $curl -O https://fastdl.mongodb.org/osx/mongodb-osx-x86_64-3.4.2.tgz
 ```
