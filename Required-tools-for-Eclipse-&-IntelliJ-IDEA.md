@@ -7,6 +7,7 @@
 ```bash
 $java -jar lombok.jar
 ```
+* Then do not forget move lombok.jar to your project 
 
 ## Installation lombok for IntelliJ
 - Using IDE built-in plugin system on Windows:
